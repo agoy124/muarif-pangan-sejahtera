@@ -11,7 +11,7 @@ export default function About() {
             <div className="absolute -top-4 -left-4 w-24 h-24 bg-amber-100 rounded-tl-3xl -z-10"></div>
             <div className="absolute -bottom-4 -right-4 w-24 h-24 bg-amber-100 rounded-br-3xl -z-10"></div>
             <img
-              src="https://images.unsplash.com/photo-1593113598322-210835684285?q=80&w=1000&auto=format&fit=crop"
+              src="https://plus.unsplash.com/premium_photo-1683121325304-444b731d146c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
               alt="Briquette Manufacturing"
               className="w-full rounded-2xl shadow-xl"
             />
